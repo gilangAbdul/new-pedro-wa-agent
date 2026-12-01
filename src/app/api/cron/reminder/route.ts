@@ -72,7 +72,7 @@ export async function GET(request: Request) {
         .map((p) => `@${p.cleanNumber}`)    
         .join('\n');
 
-      messageBody = `🔔 *PENGINGAT PRESENSI & LOGBOOK PST*\n\nKepada pegawai berikut:\n\n${daftarPetugas}\n\nTerima kasih telah bertugas di meja layanan PST hari ini, Jangan lupa mengisi Daftar Hadir & Logbook Presensi melalui tautan berikut:\n\n🔗 s.bps.go.id/presensi_PST_Metro\n\nKedisiplinan mengisi presensi sangat mendukung akuntabilitas layanan instansi kita.✨\n\n> Pesan Otomatis dari New Pedro`;
+      messageBody = `🔔 *PENGINGAT PRESENSI & LOGBOOK PST*\n\nKepada pegawai berikut:\n\n${daftarPetugas}\n\nTerima kasih telah bertugas di meja layanan PST hari ini, Jangan lupa mengisi Daftar Hadir & Logbook Presensi melalui tautan berikut:\n\n🔗 https://daftarhadir.web.bps.go.id/#/go/iKuJ4 \n\nKedisiplinan mengisi presensi sangat mendukung akuntabilitas layanan instansi kita.✨\n\n> Pesan Otomatis dari New Pedro`;
     }
 
     if (dryRun) {
